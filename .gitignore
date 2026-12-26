@@ -1,26 +1,40 @@
-# Secrets
+# Secrets — never commit real API keys
 .env
 .env.*
 !.env.example
+!**/.env.example
+*.pem
+credentials.json
+secrets.json
 
 # Jupyter
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
 
 # Python
 __pycache__/
+**/__pycache__/
 *.py[cod]
 .venv/
 venv/
 env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
 
 # OS / editor
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
 
 # Vector DB local stores
 chroma/
+chroma_db/
+.chroma/
 *.faiss
 *.pkl
+
+# Local notes — do not push to GitHub
+docs/
